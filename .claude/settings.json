@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list *)",
+      "Bash(python3 -m pip show pinscrape)",
+      "Bash(python3 -c \"import sys; print\\('Python version:', sys.version\\); print\\('Python path:', sys.executable\\)\")",
+      "Read(//home/shivam/**)",
+      "Bash(chmod +x /home/shivam/pintrest_bot/start_backend.sh /home/shivam/pintrest_bot/start_frontend.sh)",
+      "Bash(chmod +x /home/shivam/pintrest_bot/train.py)",
+      "Bash(python __main__.py --help)"
+    ]
+  }
+}

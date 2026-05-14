@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Cake Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎂 Bakery Cake Finder</h1>
+            <p>Find your perfect cake design with AI</p>
+            <div class="status-bar">
+                <span id="connection-status">Connecting...</span>
+                <span id="context-status">Context: <strong id="current-context">-</strong></span>
+                <button id="new-conversation-btn" class="btn-secondary">New Conversation</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="chat-container">
+                <div class="chat-messages" id="chat-messages">
+                    <div class="welcome-message">
+                        <h2>Welcome! 👋</h2>
+                        <p>I'm your AI cake design assistant. I can help you find the perfect cake for any occasion!</p>
+                        <p><strong>How it works:</strong></p>
+                        <ol>
+                            <li>Tell me your name to get started</li>
+                            <li>Share your cake requirements (occasion, flavor, design style)</li>
+                            <li>I'll search Pinterest for matching designs</li>
+                            <li>Browse the results and select your favorite!</li>
+                        </ol>
+                        <p class="example"><em>Example: "Create a customer profile for Alice"</em></p>
+                    </div>
+                </div>
+
+                <div class="image-gallery" id="image-gallery" style="display: none;">
+                    <h3>Pinterest Results</h3>
+                    <div class="gallery-grid" id="gallery-grid"></div>
+                </div>
+
+                <div class="chat-input-container">
+                    <input
+                        type="text"
+                        id="user-input"
+                        placeholder="Type your message here..."
+                        autocomplete="off"
+                    />
+                    <button id="send-btn" class="btn-primary">Send</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by FastWorkflow + Pinterest</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

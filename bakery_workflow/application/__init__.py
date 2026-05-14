@@ -1,0 +1,1 @@
+"""Bakery application business logic."""
