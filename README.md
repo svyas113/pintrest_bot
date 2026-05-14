@@ -315,6 +315,19 @@ For issues or questions:
 - Review FastWorkflow documentation
 - Open an issue on GitHub
 
+## Secrets
+
+This repository does not contain real API keys. To set up secrets locally, copy the example passwords file and fill in your keys:
+
+```bash
+cp bakery_workflow/fastworkflow.passwords.env.example bakery_workflow/fastworkflow.passwords.env
+# edit bakery_workflow/fastworkflow.passwords.env and replace placeholders with your API keys
+```
+
+- Do **not** commit `bakery_workflow/fastworkflow.passwords.env`. It is listed in `.gitignore`.
+- If you previously pushed secrets, rotate those credentials immediately.
+- For CI/deployments, store secrets in your platform's secret manager (for GitHub: Repository Settings → Secrets).
+
 ---
 
 Built with ❤️ for bakeries everywhere
