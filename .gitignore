@@ -43,3 +43,7 @@ env/
 
 # macOS
 .DS_Store
+
+# Secrets
+bakery_workflow/fastworkflow.passwords.env
+
